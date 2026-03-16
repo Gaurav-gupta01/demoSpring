@@ -1,0 +1,14 @@
+body {
+    background-color: rgb(220, 168, 168);
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    line-height: 1.5;
+}
+
+#topstick {
+    color: rgb(216, 147, 147);
+    height: 20px;
+    width: 100px;
+    border-top-right-radius: 5px;
+}
